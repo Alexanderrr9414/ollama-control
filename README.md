@@ -2,6 +2,8 @@
 
 Aplicación de escritorio (GTK 3) para **encender, apagar y controlar el inicio automático de Ollama** en Linux Mint / Ubuntu desde el menú de aplicaciones, evitando que consuma RAM cuando no lo estás usando.
 
+![Vista previa de Ollama Control](screenshots/ollama-control.png)
+
 ## Qué hace
 
 - **Muestra el estado en tiempo real**: si Ollama está activo o apagado, cuánta **RAM** consume y qué **modelos** están cargados en memoria (`/api/ps`).
